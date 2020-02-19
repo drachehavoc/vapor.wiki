@@ -1,4 +1,4 @@
-- [Vapor](vapor)
-  - [Router](router)
-  - [Schema](schema)
-  - [Visual Editor](visual-editor)
+- [Vapor](Vapor)
+  - [Router](Router)
+  - [Schema](Schema)
+  - [Visual Editor](Visual-Editor)
